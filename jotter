@@ -1,0 +1,6 @@
+print_board
+make_move
+check_winner
+switch_player
+play
+get_ai_move(try to win, try to block opponent, take center, corner, side if available)
